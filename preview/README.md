@@ -53,6 +53,20 @@ An intuitive interface for accessing user profiles and historical information.
 
 ---
 
+## 04 — Server logging
+
+Automated event tracking for moderation, security and server management.
+
+| Message deletion | Moderation actions |
+| :---: | :---: |
+| ![](logs%20msg-erased%20preview.png) | ![](logs%20punishments%20preview.png) |
+
+| Member join | Member leave |
+| :---: | :---: |
+| ![](logs%20entered%20preview.png) | ![](logs%20exit%20preview.png) |
+
+---
+
 <div align="center">
 
 **designed & developed by [helltly](https://github.com/helltly).**
