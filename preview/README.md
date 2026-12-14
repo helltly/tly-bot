@@ -5,7 +5,7 @@
 
 A closer look at the experience.
 
-[Back to project](../README.md)
+[← Back to project](../README.md)
 
 </div>
 
@@ -16,7 +16,7 @@ A closer look at the experience.
 A clean and intuitive command menu.
 
 <div align="center">
-  <img src="help.png" width="600">
+  <img src="help%20preview.png" width="600">
 </div>
 
 ---
@@ -27,18 +27,18 @@ Interactive member verification and access management.
 
 | Verification panel | Member selection |
 | :---: | :---: |
-| ![](system-verification.png) | ![](system-verification-2.png) |
+| ![](system-verificacion%20preview.png) | ![](system-verificacion%202%20preview.png) |
 
 | Access request | Access approval |
 | :---: | :---: |
-| ![](logs-request.png) | ![](logs-approved.png) |
+| ![](logs-request%20preview.png) | ![](logs-approved%20preview.png) |
 
 ### Direct notification
 
 Automatic private notification after approval.
 
 <div align="center">
-  <img src="msg-pv.png" width="650">
+  <img src="msg-pv%20preview.png" width="650">
 </div>
 
 ---
