@@ -34,6 +34,12 @@ Designed with a minimalist approach, combining functionality with a clean and co
 - Prefixless commands
 - Custom embedded messages
 
+## Preview
+
+Explore the interface and features of tly.
+
+[View project gallery →](./preview/README.md)
+
 ## Technologies
 
 - JavaScript
