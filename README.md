@@ -7,9 +7,11 @@
 
 A minimalist Discord bot built for modern communities.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-121214?style=for-the-badge&logo=javascript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-121214?style=for-the-badge&logo=node.js&logoColor=white)
-![Discord.js](https://img.shields.io/badge/Discord.js-121214?style=for-the-badge&logo=discord&logoColor=white)
+
+![JavaScript](https://img.shields.io/badge/JavaScript-121214?style=flat-square&logo=javascript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-121214?style=flat-square&logo=node.js&logoColor=white)
+![Discord.js](https://img.shields.io/badge/Discord.js-121214?style=flat-square&logo=discord&logoColor=white)
+
 
 </div>
 
