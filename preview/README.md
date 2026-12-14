@@ -67,6 +67,42 @@ Automated event tracking for moderation, security and server management.
 
 ---
 
+## 05 — Welcome system
+
+Automated welcome messages for new community members.
+
+<div align="center">
+  <img src="webhook%20system%20preview.png" width="650">
+</div>
+
+---
+
+## 06 — Utilities
+
+Simple and efficient tools designed for everyday use.
+
+### Avatar system
+
+<div align="center">
+  <img src="av%20system%20preview.png" width="600">
+</div>
+
+---
+
+## 07 — Social interactions
+
+Interactive commands designed to encourage community engagement.
+
+| Hugging | Kissing |
+| :---: | :---: |
+| ![](hugging%20interaction%20preview.png) | ![](kissing%20interaction%20preview.png) |
+
+| Punching | Slapping |
+| :---: | :---: |
+| ![](punching%20interaction%20preview.png) | ![](slap%20interaction%20preview.png) |
+
+---
+
 <div align="center">
 
 **designed & developed by [helltly](https://github.com/helltly).**
