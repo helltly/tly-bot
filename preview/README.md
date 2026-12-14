@@ -27,18 +27,18 @@ Interactive member verification and access management.
 
 | Verification panel | Member selection |
 | :---: | :---: |
-| ![](verification.png) | ![](member-selection.png) |
+| ![](system-verification.png) | ![](system-verification-2.png) |
 
 | Access request | Access approval |
 | :---: | :---: |
-| ![](access-request.png) | ![](approval.png) |
+| ![](logs-request.png) | ![](logs-approved.png) |
 
 ### Direct notification
 
 Automatic private notification after approval.
 
 <div align="center">
-  <img src="notification.png" width="650">
+  <img src="msg-pv.png" width="650">
 </div>
 
 ---
