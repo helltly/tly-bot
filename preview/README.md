@@ -72,7 +72,7 @@ Automated event tracking for moderation, security and server management.
 Automated welcome messages for new community members.
 
 <div align="center">
-  <img src="webhook%20system%20preview.png" width="650">
+  <img src="welcome%20preview.png" width="650">
 </div>
 
 ---
