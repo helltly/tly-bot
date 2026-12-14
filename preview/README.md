@@ -86,6 +86,15 @@ Simple and efficient tools designed for everyday use.
 | :---: | :---: |
 | ![](av%20system%20preview.png) | ![](webhook%20system%20preview.png) |
 
+### Nuke system
+
+Instantly reset a channel with a single administrative command.
+
+(https://github.com/user-attachments/assets/6a3cba8e-bf1d-4642-b5d0-7f2beea38bf4
+)
+
+> **Note:** Want to clear the chat? Simply type `nuke`, as demonstrated above. The channel will be recreated while preserving its existing permissions. This command is restricted to administrators.
+
 ---
 
 ## 07 — Social interactions
