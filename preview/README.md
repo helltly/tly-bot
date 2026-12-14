@@ -77,15 +77,14 @@ Automated welcome messages for new community members.
 
 ---
 
+
 ## 06 — Utilities
 
 Simple and efficient tools designed for everyday use.
 
-### Avatar system
-
-<div align="center">
-  <img src="av%20system%20preview.png" width="600">
-</div>
+| Avatar system | Webhook system |
+| :---: | :---: |
+| ![](av%20system%20preview.png) | ![](webhook%20system%20preview.png) |
 
 ---
 
