@@ -43,6 +43,16 @@ Automatic private notification after approval.
 
 ---
 
+## 03 — User information system
+
+An intuitive interface for accessing user profiles and historical information.
+
+| User information | Interactive options |
+| :---: | :---: |
+| ![](ui%20system%20preview.png) | ![](ui%20options%20preview.png) |
+
+---
+
 <div align="center">
 
 **designed & developed by [helltly](https://github.com/helltly).**
