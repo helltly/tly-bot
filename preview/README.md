@@ -91,7 +91,7 @@ Simple and efficient tools designed for everyday use.
 
 Instantly reset a channel with a single administrative command.
 
-https://github.com/user-attachments/assets/6a3cba8e-bf1d-4642-b5d0-7f2beea38bf4
+[https://github.com/user-attachments/assets/6a3cba8e-bf1d-4642-b5d0-7f2beea38bf4](https://github.com/user-attachments/assets/f75c978e-b8d8-4bda-bb42-ff1384f6aa5c)
 
 > **Note:** Want to clear the chat? Simply type `nuke`, as demonstrated above. The channel will be recreated while preserving its existing permissions. This command is restricted to administrators.
 
